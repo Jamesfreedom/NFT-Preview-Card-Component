@@ -1,0 +1,125 @@
+:root {
+    --Soft-Blue: hsl(215, 51%, 70%);
+    --Cyan: hsl(178, 100%, 50%);
+    --White: hsl(0, 0%, 100%);
+    --Main-Bg: hsl(217, 52%, 11%);
+    --Card-BG: hsl(216, 50%, 16%);
+    --Line: hsl(0, 0%, 98%);
+}
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--Main-Bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 400px;
+    min-height: 400px;
+    background-color: var(--Card-BG);
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 5px 5px 25px rgba(0, 0, 0, 0.3), -5px -5px 25px rgba(0, 0, 0, 0.3);
+}
+.img-div {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-color: var(--Cyan);
+    border-radius: 7px;
+}
+
+.img-div>img {
+    width: 100%;
+}
+.img-div:hover>img:first-child {
+    opacity: 0.5;
+}
+.img-div>img:last-child {
+    width: 12%;
+    position: absolute;
+    display: none;
+}
+.img-div:hover>img:last-child {
+    display: block;
+}
+.img-div:hover {
+    cursor: pointer;
+}
+.title {
+    color: var(--White);
+    padding: 20px 0px;
+}
+.title:hover {
+    color: var(--Cyan);
+    cursor: pointer;
+}
+
+.desc {
+    color: var(--Soft-Blue);
+}
+
+.details {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+    border-bottom: 1px solid var(--Soft-Blue);
+}
+.details>p {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+}
+.details>p:first-child {
+    color: var(--Cyan);
+}
+
+.details>p:last-child {
+    color: var(--Soft-Blue);
+}
+.nft-tag {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0px 15px;
+}
+.nft-tag>img {
+    width: 10%;
+    border: 1px solid var(--White);
+    border-radius: 50%;
+}
+.nft-tag>p {
+    color: var(--Soft-Blue);
+}
+.nft-tag>p span {
+    color: var(--White);
+}
+.nft-tag>p span:hover {
+    color: var(--Cyan);
+    cursor: pointer;
+}
+
+@media screen and (max-width: 500px) {
+    .container {
+        padding: 20px;
+    }
+    .card {
+        width: 100%;
+    }
+}
